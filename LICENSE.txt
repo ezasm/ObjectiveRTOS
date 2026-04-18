@@ -1,0 +1,73 @@
+CUSTOM NON-COMMERCIAL LICENSE
+
+Copyright (c) 2026 Pawel Sokol <pawel.sokol.job@gmail.com>
+All rights not expressly granted under this license are reserved.
+
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to use,
+copy, modify, and distribute the Software, subject to the following conditions:
+
+1. Non-Commercial Use Only
+   - The Software may be used, copied, modified, and distributed only for
+     non-commercial purposes without prior written permission from the
+     Copyright Holder. "Non-commercial" means not primarily intended for or
+     directed toward commercial advantage or monetary compensation.
+
+2. Attribution and Copyright
+   - Redistributions of the Software, in original or modified form, must
+     preserve and retain the above copyright notice, this list of
+     conditions, and the following disclaimer. All copies, derivatives, and
+     redistributed versions must clearly attribute the original author:
+     "Copyright (c) 2026 Pawel Sokol".
+
+3. Derivative Works
+   - Derivative works (modified versions of the Software) are permitted,
+     provided they comply with Section 1 (Non-Commercial Use Only) and
+     preserve the original copyright and attribution as specified in
+     Section 2. Derivatives may include their own copyright statement for
+     new contributions but must always acknowledge the original copyright
+     holder and state which parts are modified.
+
+4. Commercial Use
+   - Commercial use of the Software (use intended for commercial advantage,
+     profit, or revenue generation) is not permitted under this license
+     without a separate, written commercial license from the Copyright
+     Holder. To request a commercial license, contact the author at
+     pawel.sokol.job@gmail.com. Typical commercial licensing terms are
+     negotiable (example: a royalty of 10% of generated revenue), but all
+     commercial use requires explicit written permission agreed between the
+     parties.
+
+5. Educational and Demonstration Exception
+   - Notwithstanding Section 1 (Non-Commercial Use Only) and Section 4
+     (Commercial Use), permission is granted to create, publish, and
+     distribute educational content that presents or demonstrates the use
+     or behavior of the Software. Examples include videos, blog posts,
+     tutorials, course materials, slide decks, and sample projects.
+   - Such educational or demonstrative works must preserve and retain the
+     original author's attribution and copyright notice as specified in
+     Section 2. The attribution should be visible in the content (e.g., in
+     video descriptions, tutorial headers, or documentation) and include
+     the copyright holder's name and a reference to this Software.
+   - Monetization of educational content is permitted (for example,
+     advertising revenue, paid courses, sponsorships, or platform
+     monetization such as YouTube partnership), provided the attribution
+     requirement is met and no part of the Software is relicensed in a way
+     that removes or obscures the original copyright notice.
+
+6. No Warranty
+   - The Software is provided "AS IS", without warranty of any kind, express
+     or implied, including but not limited to the warranties of
+     merchantability, fitness for a particular purpose and noninfringement.
+     In no event shall the Copyright Holder be liable for any claim, damages
+     or other liability, whether in an action of contract, tort or otherwise,
+     arising from, out of or in connection with the Software or the use or
+     other dealings in the Software.
+
+7. Contact
+   - For commercial licensing or other inquiries contact:
+     pawel.sokol.job@gmail.com
+
+By using the Software, you agree to be bound by the terms of this license.
+If you do not agree to the terms, do not use or distribute the Software.

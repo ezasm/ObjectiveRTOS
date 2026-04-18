@@ -1,0 +1,34 @@
+#######################################
+# Syntax coloring map for ORTOS
+#######################################
+
+
+
+
+
+ORTOS_next_tick	KEYWORD1
+
+runnable	KEYWORD1
+task	KEYWORD1
+
+start_task	KEYWORD2
+run	KEYWORD2
+
+add_task_to_queue	KEYWORD2
+remove_task_from_queue	KEYWORD2
+is_task_enqueued	KEYWORD2
+is_task_finished	KEYWORD2
+time_stamp	KEYWORD2
+end_task	KEYWORD2
+rerun_task	KEYWORD2
+delay_task	KEYWORD2
+
+tick_counter			RESERVED_WORD
+current_task			RESERVED_WORD
+first_task			RESERVED_WORD
+
+SCHEDULER_TICKS_PER_SECOND	LITERAL1
+
+SECONDS	KEYWORD1		PREPROCESSOR
+MILLISECONDS	KEYWORD1		PREPROCESSOR
+MICROSECONDS	KEYWORD1		PREPROCESSOR
